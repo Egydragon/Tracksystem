@@ -220,7 +220,7 @@ export default function App() {
     }
     setTimerRunning(Boolean(session.isRunning));
     setSessionSeconds(session.totalTrackedSeconds || 0);
-  }, [loggedInMember]);
+  }, [loggedInMember, sessions]);
 
   const currentMemberData = useMemo(() => {
     if (!loggedInMember) return null;
